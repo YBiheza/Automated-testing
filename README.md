@@ -7,13 +7,15 @@ The function is checking attached file (like CV on career sites). The logic is t
 
 #### Business requirements:
 - format: pdf (PDF), docx, png (PNG);
-- size: less than 7 mb (7mb is not available)
+- size: less than 7 mb (7mb is not available) and file less then 2KB is not available too, because it is too small (2KB is available)
 - user can not attach more than 2 files (2 is available)
 - user can not attach 0 files, the field is obligatory
 
 #### Input, output of the function
 - Input: the array of the files which user has selected
-- Output: true if all the requirements completed, and false in all other cases
+- Output: object with 2 fields:
+    - isValid: true if all the requirements completed, and false in all other cases;
+    - error: description of the error (string).
 
 #### Description of the test scenarios, identifying positive, negative, and boundary tests
 ###### Smoke tests:

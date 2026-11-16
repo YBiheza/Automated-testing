@@ -28,6 +28,13 @@ export function showFile(input) {
     for (const file of input) {
         let current = file;
 
+        if(!current || typeof current !== 'object') {
+            return {
+                isValid: false,
+                error: 'Input error. Try again'
+            }
+        }
+
         if (typeof current.name !== 'string') {
             return {
                 isValid: false,

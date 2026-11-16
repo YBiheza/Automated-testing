@@ -24,41 +24,6 @@ describe ('Extension tests', ()=> {
             expect(result.isValid).to.be.true;
         })
     })
-
-    /*it ('should return true if the extension of files are pdf', () => {
-        let result = showFile(validInputObject)
-        expect(result.isValid).to.be.true;
-    }) 
-
-    it ('should return true if the extension of files are png', () => {
-        validInputObject[0].name = 'cv.png'
-        let result = showFile(validInputObject)
-        expect(result.isValid).to.be.true;
-    }) 
-
-    it ('should return true if the extension of files are doc', () => {
-        validInputObject[0].name = 'cv.doc'
-        let result = showFile(validInputObject)
-        expect(result.isValid).to.be.true;
-    }) 
-
-    it ('should return true if the extension of files are docx', () => {
-        validInputObject[0].name = 'cv.docx'
-        let result = showFile(validInputObject)
-        expect(result.isValid).to.be.true;
-    })
-
-    it ('should return true if the extension of files are PDF', () => {
-        validInputObject[0].name = 'cv.PDF'
-        let result = showFile(validInputObject)
-        expect(result.isValid).to.be.true;
-    }) 
-
-    it ('should return true if the extension of files are PNG', () => {
-        validInputObject[0].name = 'cv.PNG'
-        let result = showFile(validInputObject)
-        expect(result.isValid).to.be.true;
-    })*/
 })
 
 describe ('Input array size tests (amount of files)', ()=> {
@@ -102,7 +67,6 @@ describe ('File Size tests', ()=> {
         expect(result.isValid).to.be.true;
     })
 })
-
 
 describe ('Negative tests tests', () => {
     let validInputObject
