@@ -6,8 +6,8 @@
 The function is checking attached file (like CV on career sites). The logic is that the button on the website opens the window of file explorer, where the user can choose **1 or 2 files**. It is available to choose in explorer more than 2 files, but the function returns false in this case and ask to choose files again. The field on the website is obligatory, so it is **obligatory to add at least 1 file**.
 
 #### Business requirements:
-- format: pdf (PDF), docx, png (PNG);
-- size: less than 7 mb (7mb is not available) and file less then 2KB is not available too, because it is too small (2KB is available)
+- format: pdf (PDF), doc, docx, png (PNG);
+- size: available less than 7 mb (7mb is not available) and file more then 2KB  (2KB is available)
 - user can not attach more than 2 files (2 is available)
 - user can not attach 0 files, the field is obligatory
 
@@ -44,9 +44,11 @@ The function is checking attached file (like CV on career sites). The logic is t
     - negative test if the file is empty (0 bytes),
     - negative test if the file size less than 2 KB,
 
+##### Tests for pair of files 
+- negative test if the first file has invalid extension, and second file's extension is valid,
+- negative test if first file has valid size, and second file is bigger than 7 MB (invalid),
+
 ###### Boundary values
-1. Input test
-    - negative test if input is emp
 1. Amount of loaded files:
     - positive test if exactly 2 files were loaded,
 2. File Size Tests
@@ -67,7 +69,7 @@ The function is checking attached file (like CV on career sites). The logic is t
 
 #### Instructions
 - create a folder on your PC
-- execute git clone <ссылка-на-репозиторий> inside created folder
+- execute git clone https://github.com/YBiheza/Automated-testing.git inside created folder
 - execute git checkout task1
 - execute npm run test
 

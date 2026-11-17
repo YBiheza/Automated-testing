@@ -3,7 +3,7 @@ const MAX_FILE_SIZE = 7 * BYTES_IN_KB * BYTES_IN_KB;
 const MIN_FILE_SIZE = 2 * BYTES_IN_KB
 const ALLOWED_EXTENSIONS = ['.pdf', '.doc', '.docx', '.png'];
 
-export function showFile(input) {
+export function checkLoadedFiles(input) {
     if (!input || !Array.isArray(input)) {
         return {
             isValid: false,
