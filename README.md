@@ -66,6 +66,7 @@ The function is checking attached file (like CV on career sites). The logic is t
 ##### File dataparsing tests
 - negative test if the filename is not a string
 - negative test if the filesize is not a number
+- negative test if the file was not parsed as an object
 
 #### Instructions
 - create a folder on your PC

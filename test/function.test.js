@@ -259,4 +259,11 @@ describe('File data parse tests', ()=> {
         expect(result.isValid).to.be.false
         expect(result.error).to.equal('File size is not a number.')
     })
+
+    it('Should return false if file is not an object', ()=> {
+        validInputObject = ['cv1', 4 * MB]
+        let result = checkLoadedFiles(validInputObject)
+        expect(result.isValid).to.be.false
+        expect(result.error).to.equal('Input error. Try again')
+    })
 })
