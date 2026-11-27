@@ -1,3 +1,59 @@
+#### Tools description
+
+##### ES Modules
+Allows writing code in separate files and use 'import/export'. Also using strict mode by default
+
+Add to `package.json`:
+```json
+"type": "module"
+```
+
+##### Babel
+Transpiler, which "translates" code for a language, which is understandable for the environment.
+
+```    npm install --save-dev @babel/core @babel/register @babel/preset-env
+```
+##### ESLint
+Tool for code analysis. It helps to find any syntax mistakes in code and it can fix some problems as tabs, extra spaces etc.
+
+```    npm install --save-dev eslint @eslint/js globals
+```
+##### Code Coverage
+Shows the percentage of the code which is covered by tests. It checks how many lines, functions, if-else branches etc. were executed during test process
+
+```    npm install --save-dev c8
+```
+###### Results
+30 passing (72ms)
+```text
+-------------|---------|----------|---------|---------|-------------------
+File         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------|---------|----------|---------|---------|-------------------
+All files    |     100 |      100 |     100 |     100 |                   
+ function.js |     100 |      100 |     100 |     100 |                   
+-------------|---------|----------|---------|---------|-------------------
+```
+
+##### Husky pre-commit hook
+It allows to set git-hooks (e.g. pre-commit hook) for example to forbid the commit if there are some mistakes in tests and eslint mistakes 
+due to the phrase `npm run lint && npm run test`
+
+    ```npm install --save-dev husky```
+    ```npx husky init```
+
+##### GitLab CI/CD -> **GitHub Actions** 
+To start the checking process not only locally but also on the server after every push/pull_request. Analogue of the CI/CD. Also allows the team see all check (green/red)  `'.github/workflows/ci.yml'`
+
+##### Instructions
+- create a folder on your PC
+- execute git clone https://github.com/YBiheza/Automated-testing.git inside created folder
+- execute git checkout task2
+- execute npm ci
+- execute npm run lint
+- execute npm run test
+- execute npm run coverage
+- execute npm run coverage:check
+______________________________________________________________________________
 #### The project name and purpose
 ### Files-Checker:
 ##### The function for checking loaded attached files
@@ -68,7 +124,7 @@ The function is checking attached file (like CV on career sites). The logic is t
 - negative test if the filesize is not a number
 - negative test if the file was not parsed as an object
 
-#### Instructions
+#### Instructions (old version)
 - create a folder on your PC
 - execute git clone https://github.com/YBiheza/Automated-testing.git inside created folder
 - execute git checkout task1
