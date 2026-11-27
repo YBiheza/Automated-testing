@@ -11,17 +11,20 @@ Add to `package.json`:
 ##### Babel
 Transpiler, which "translates" code for a language, which is understandable for the environment.
 
-```    npm install --save-dev @babel/core @babel/register @babel/preset-env
+```powershell    
+    npm install --save-dev @babel/core @babel/register @babel/preset-env
 ```
 ##### ESLint
 Tool for code analysis. It helps to find any syntax mistakes in code and it can fix some problems as tabs, extra spaces etc.
 
-```    npm install --save-dev eslint @eslint/js globals
+```powershell    
+    npm install --save-dev eslint @eslint/js globals
 ```
 ##### Code Coverage
 Shows the percentage of the code which is covered by tests. It checks how many lines, functions, if-else branches etc. were executed during test process
 
-```    npm install --save-dev c8
+```powershell    
+    npm install --save-dev c8
 ```
 ###### Results
 30 passing (72ms)
@@ -38,8 +41,10 @@ All files    |     100 |      100 |     100 |     100 |
 It allows to set git-hooks (e.g. pre-commit hook) for example to forbid the commit if there are some mistakes in tests and eslint mistakes 
 due to the phrase `npm run lint && npm run test`
 
-    ```npm install --save-dev husky```
-    ```npx husky init```
+```powershell
+    npm install --save-dev husky
+    npx husky init
+```
 
 ##### GitLab CI/CD -> **GitHub Actions** 
 To start the checking process not only locally but also on the server after every push/pull_request. Analogue of the CI/CD. Also allows the team see all check (green/red)  `'.github/workflows/ci.yml'`
